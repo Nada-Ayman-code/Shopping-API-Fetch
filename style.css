@@ -1,0 +1,48 @@
+
+body {
+  margin: 10px;
+
+}
+
+.container {
+  width: 100%;
+  margin: 0;
+}
+
+button {
+  margin: 5px;
+  padding: 10px;
+  background-color: rgb(214, 222, 219);
+}
+
+.section1 {
+  border: 2px solid black;
+  padding: 20px;
+  margin: 0;
+  justify-content: center;
+  align-items: center;
+}
+
+.output {
+  background-color: rgb(245, 247, 246);
+  padding: 10px;
+  margin: 5px;
+  width: 1430px;
+  justify-content: center;
+  align-items: center;
+}
+
+.products{
+  display: grid;
+  grid-template-columns: repeat(4, 360px); /* 5 columns, each 200px wide */
+  border: 5px solid black;
+}
+
+.box:hover, .box:active{
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+figure{
+  text-align: center;
+  box-shadow: 3px 5px 10px rgba(0, 0, 0, 0.3);
+}
